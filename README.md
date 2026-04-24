@@ -19,3 +19,23 @@ Instead of searching for answers, users can discover new ideas by following rela
 ## Live
 
 https://curiodrops.com
+
+
+## Status
+
+Currently in active development.
+
+
+## Support
+
+CurioDrops is free to use.
+
+If you enjoy the experience, you can support the project through optional donations.
+
+
+## Future Plans
+
+- Expand exploration features
+- Improve discovery algorithms
+- Add new visual experiences
+
