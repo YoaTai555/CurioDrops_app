@@ -39,3 +39,5 @@ If you enjoy the experience, you can support the project through optional donati
 - Improve discovery algorithms
 - Add new visual experiences
 
+## Image
+https://curiodrops.com/share/card/c_f4nt8r3w?locale=ja
